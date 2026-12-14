@@ -98,3 +98,13 @@ Way better, isn't it?
 ----
 
 *Picture: In the 2015 AFL Semi Final at the MCG in Melbourne on Friday, 18 September 2015, Hawthorn defeated Adelaide by 74 points, 21.9 (135) to 8.13 (61), in front of a crowd of 70,879. I was there, and the rules seemed arcane to me. Still, there were clearly two teams on the field, and the object of the game was obvious.*
+
+----
+
+Join the discussion:
+Mastodon: https://mastodon.imichka.me/@imichka/117786771203589937
+LinkedIn: https://lnkd.in/p/etb7WGua
+
+----
+
+*This post reflects my personal opinions and experience only. It does not represent the views or positions of my employer or any organisation I am affiliated with.*
