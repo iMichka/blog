@@ -11,7 +11,7 @@ cover:
   relative: true
 ---
 
-You are sitting at the daily-standup.
+You are sitting at the daily stand-up.
 
 A data engineer gives his update: “I am working on the data backfill for project X. No blockers. It will be ready today, and I will check with the requesting team to confirm the task is done.”
 
@@ -71,7 +71,7 @@ Another approach I am taking now is to split my team’s rituals and backlog: on
 
 This allows for one backlog refinement per role. For the team, this can free up almost an hour per week. For the backlog owner, it might mean a bit more backlog refinement and context switching, but this only affects one person, and backlog refinement is his job anyway.
 
-If the team is fewer than 5 members: daily-standups, retrospectives and sprint launches can be done together. Even if topics diverge, it is still efficient for sharing information and for having a short moment where all team members get together.
+If the team is fewer than 5 members: daily stand-ups, retrospectives and sprint launches can be done together. Even if topics diverge, it is still efficient for sharing information and for having a short moment where all team members get together.
 
 If it is between 5 and 8: maybe consider doing some of these rituals separately.
 
