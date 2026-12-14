@@ -102,7 +102,9 @@ Way better, isn't it?
 ----
 
 Join the discussion:
+
 Mastodon: https://mastodon.imichka.me/@imichka/117786771203589937
+
 LinkedIn: https://lnkd.in/p/etb7WGua
 
 ----
