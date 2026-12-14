@@ -1,13 +1,13 @@
 ---
 title: 'Why is the cloud engineer in my data team’s daily?'
-date: '2026-11-09T07:33:17+01:00'
-draft: true
+date: '2026-12-14T21:00:00+01:00'
+draft: false
 cover:
   hidden: false
   hiddenInList: false
   hiddenInSingle: false
   image: "cover.jpeg"
-  alt: ""
+  alt: "An Australian Football game"
   relative: true
 ---
 
@@ -94,3 +94,7 @@ A data engineer gives his update: “I am working on the data backfill for proje
 Another data engineer gives his update: “There is a data quality issue in a dataset used by project X, reported by the business team. It looks like a backfill problem. I will double-check it with you today, it might be related to your ticket.”
 
 Way better, isn't it?
+
+----
+
+*Picture: In the 2015 AFL Semi Final at the MCG in Melbourne on Friday, 18 September 2015, Hawthorn defeated Adelaide by 74 points, 21.9 (135) to 8.13 (61), in front of a crowd of 70,879. I was there, and the rules seemed arcane to me. Still, there were clearly two teams on the field, and the object of the game was obvious.*
