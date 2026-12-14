@@ -1,5 +1,5 @@
 ---
-title: 'Why is my data engineer at the cloud engineer's daily stand-up?'
+title: "Why is my data engineer at the cloud engineer's daily stand-up?"
 date: '2026-12-14T21:00:00+01:00'
 draft: false
 cover:
